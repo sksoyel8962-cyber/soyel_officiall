@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<title>soy​el_officiall — Official Website</title>
+<style>
+:root{--bg:#090e1c;--panel:#111a2d;--panel2:#17233b;--text:#f4f7ff;--muted:#aab6cf;--line:#263653;--accent:#8b7cff;--cyan:#5ce1e6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#24204d 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff14}
+.brand{font-weight:850;letter-spacing:.3px;font-size:1.15rem}.brand span{color:var(--cyan)}
+.navlinks{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:white}
+.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:750;cursor:pointer;background:linear-gradient(120deg,var(--accent),#5b9cff);color:white;box-shadow:0 8px 24px #6258dc35}
+.btn.secondary{background:#ffffff0b;border:1px solid var(--line);box-shadow:none}.hero{padding:84px 0 65px;display:grid;grid-template-columns:1.3fr .7fr;gap:45px;align-items:center}
+.eyebrow{color:var(--cyan);font-size:.78rem;letter-spacing:2px;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:.98;letter-spacing:-3px;margin:18px 0}.gradient{background:linear-gradient(90deg,#fff,#9b91ff 55%,#5ce1e6);background-clip:text;color:transparent}
+.lead{max-width:580px;color:var(--muted);font-size:1.1rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.profile-card{padding:28px;border:1px solid #ffffff1b;border-radius:26px;background:linear-gradient(145deg,#ffffff12,#ffffff04);box-shadow:0 30px 80px #0005;text-align:center}
+.avatar{width:116px;height:116px;margin:0 auto 18px;border-radius:34px;background:linear-gradient(135deg,#8b7cff,#5ce1e6);display:grid;place-items:center;font-size:2.8rem;font-weight:900;color:#10162a}
+.profile-card h2{margin:8px 0 2px}.handle{color:var(--cyan)}.profile-card p{color:var(--muted);margin:10px 0 20px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);padding-top:18px}.stats strong{display:block;font-size:1.15rem}.stats small{color:var(--muted)}
+section{padding:38px 0 55px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:22px}.section-head h2{font-size:1.8rem;margin:5px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile{background:var(--panel);border:1px solid var(--line);padding:23px;border-radius:18px}.tile .symbol{font-size:1.5rem}.tile h3{margin:12px 0 5px}.tile p{color:var(--muted);margin:0;font-size:.94rem}
+.socials{display:flex;gap:10px;flex-wrap:wrap}.social{padding:12px 15px;border:1px solid var(--line);background:#ffffff08;border-radius:12px;color:#e8ecff}.social:hover{border-color:var(--accent)}
+.post{display:flex;gap:15px;align-items:flex-start}.post .avatar{width:48px;height:48px;border-radius:15px;font-size:1.1rem;margin:0;flex-shrink:0}.post p{color:var(--muted);margin:5px 0 0}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.88rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.modal{position:fixed;inset:0;background:#030611c9;display:none;place-items:center;padding:20px;z-index:5}.modal.show{display:grid}.dialog{width:min(420px,100%);background:#121c31;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 30px 100px #0009}.dialog h2{margin:0 0 5px}.dialog p{color:var(--muted);margin-top:0}.field{display:block;margin:15px 0}.field span{display:block;font-size:.85rem;color:var(--muted);margin-bottom:6px}.field input{width:100%;padding:13px 14px;border-radius:11px;border:1px solid var(--line);background:#0a1223;color:white;font:inherit;outline:none}.field input:focus{border-color:var(--accent)}.dialog-actions{display:flex;gap:10px;margin-top:18px}.dialog-actions>*{flex:1}.notice{font-size:.82rem;color:#f2d99b;margin-top:14px}.close{float:right;background:none;border:0;color:var(--muted);font-size:1.4rem;cursor:pointer}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0 35px}.profile-card{max-width:420px}.grid{grid-template-columns:1fr}.navlinks{gap:13px}.navlinks a:not(:last-child){display:none}h1{letter-spacing:-2px}.section-head{display:block}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="#">soy​el<span>_officiall</span></a><div class="navlinks"><a href="#about">About</a><a href="#social">Social</a><a href="#updates">Updates</a></div><button class="btn" id="openLogin">Login / Join</button></nav>
+<main>
+<div class="hero">
+<div><div class="eyebrow">Official personal website</div><h1>Welcome to<br><span class="gradient">Soyel's world.</span></h1><p class="lead">A professional home for my profile, updates, and social connections. Follow along and stay connected with <strong>@soyel_officiall</strong>.</p><div class="actions"><a class="btn" href="#social">Connect with me</a><button class="btn secondary" id="heroLogin">Member login</button></div></div>
+<aside class="profile-card"><div class="avatar">S</div><div class="eyebrow">Creator · Personal brand</div><h2>Soyel</h2><div class="handle">@soyel_officiall</div><p>Welcome to my official space on the web.</p><div class="stats"><div><strong>01</strong><small>Profile</small></div><div><strong>24/7</strong><small>Online</small></div><div><strong>∞</strong><small>Ideas</small></div></div></aside>
+</div>
+<section id="about"><div class="section-head"><div><div class="eyebrow">Get to know me</div><h2>About this website</h2></div><p>Your profile. Your community. Your space.</p></div><div class="grid"><article class="tile"><div class="symbol">✦</div><h3>My profile</h3><p>A central place to introduce yourself, share your interests, and build your personal brand.</p></article><article class="tile"><div class="symbol">◎</div><h3>Social connections</h3><p>Bring your social platforms together so visitors can find and follow your public profiles.</p></article><article class="tile"><div class="symbol">↗</div><h3>Latest updates</h3><p>Share announcements, photos, milestones, and news with your visitors.</p></article></div></section>
+<section id="social"><div class="section-head"><div><div class="eyebrow">Find me online</div><h2>My social platforms</h2></div></div><div class="socials"><a class="social" href="#" data-platform="Instagram">◎ Instagram</a><a class="social" href="#" data-platform="Facebook">f Facebook</a><a class="social" href="#" data-platform="YouTube">▶ YouTube</a><a class="social" href="#" data-platform="TikTok">♪ TikTok</a><a class="social" href="#" data-platform="X">𝕏 X</a></div><p style="color:var(--muted);font-size:.85rem;margin-top:14px">These are placeholders. Add your real profile links before publishing.</p></section>
+<section id="updates"><div class="section-head"><div><div class="eyebrow">Community space</div><h2>Latest from Soyel</h2></div></div><div class="tile post"><div class="avatar">S</div><div><strong>Welcome to soyel_officiall!</strong><p>This is where new updates and announcements can appear. Sign in functionality and member posts need a secure server connection to become a real social platform.</p></div></div></section>
+</main>
+<footer><span>© <span id="year"></span> soyel_officiall. All rights reserved.</span><span>Made as your official digital home.</span></footer>
+</div>
+<div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle"><div class="dialog"><button class="close" id="closeLogin" aria-label="Close">×</button><div class="eyebrow">Member area</div><h2 id="loginTitle">Welcome back</h2><p>Sign-in preview for the website design.</p><form id="loginForm"><label class="field"><span>Email address</span><input type="email" placeholder="you@example.com" required></label><label class="field"><span>Password</span><input type="password" placeholder="Enter password" required minlength="6"></label><div class="dialog-actions"><button class="btn" type="submit">Sign in</button><button class="btn secondary" type="button" id="cancelLogin">Cancel</button></div></form><div class="notice">Demo only: this form does not create accounts or authenticate users. Connect a secure backend before collecting real passwords.</div></div></div>
+<script>
+const modal=document.getElementById('loginModal');function show(){modal.classList.add('show')}function hide(){modal.classList.remove('show')}
+document.getElementById('openLogin').onclick=show;document.getElementById('heroLogin').onclick=show;document.getElementById('closeLogin').onclick=hide;document.getElementById('cancelLogin').onclick=hide;modal.addEventListener('click',e=>{if(e.target===modal)hide()});document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+document.getElementById('loginForm').addEventListener('submit',e=>{e.preventDefault();alert('This is a visual demo. Secure sign-in is not connected yet.');});
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('[data-platform]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();alert('Add your real '+a.dataset.platform+' profile URL in the website code.')}));
+</script>
+</body></html>
